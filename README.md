@@ -35,3 +35,6 @@ Note: Sample C also contained sequences matching to Rickettsia prowazekii, which
 - Organism identification: BLAST, mapping to reference genomes with minimap2
 - Data types: short-read, long-read, FASTQ, FASTA
 - Programming: Unix/Bash, conda, Git/Github
+
+## Grade 
+- 76% (Distinction) 
